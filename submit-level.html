@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Submit Level | CIL</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            <h1>CIL</h1>
+            <span>Coelin Impossible Levels</span>
+        </div>
+
+<nav class="navigation">
+    <a href="index.html">Home</a>
+    <a href="list.html">List</a>
+    <a href="submit-level.html">Submit Level</a>
+    <a href="submit-record.html">Submit Record</a>
+    <a href="rules.html">Rules</a>
+    <a href="profile.html">Profile</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="login.html">Login</a>
+</nav>
+    </header>
+
+
+    <!-- SUBMIT LEVEL -->
+    <main>
+
+        <section class="hero">
+
+            <span class="subtitle">LEVEL SUBMISSIONS</span>
+
+            <h2>Submit a Level</h2>
+
+            <p>
+                Submit your Geometry Dash level for consideration
+                in the Coelin Impossible Levels list.
+            </p>
+
+        </section>
+
+
+        <!-- FORM CONTAINER -->
+        <section class="content">
+
+            <div class="section-title">
+
+                <h2>Level Submission Form</h2>
+
+                <p>
+                    Fill in all required information below.
+                </p>
+
+            </div>
+
+
+            <form id="level-form">
+
+                <!-- CREATOR -->
+                <div class="form-group">
+
+                    <label for="creator">CIL Username</label>
+
+                    <input
+                        type="text"
+                        id="creator"
+                        name="creator"
+                        placeholder="Sign in to your CIL account"
+                        readonly
+                    >
+
+                    <small>
+                        Your username will be linked to your CIL account.
+                    </small>
+
+                </div>
+
+
+                <!-- LEVEL NAME -->
+                <div class="form-group">
+
+                    <label for="level-name">Level Name</label>
+
+                    <input
+                        type="text"
+                        id="level-name"
+                        name="level-name"
+                        placeholder="Enter the level name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- LEVEL ID -->
+                <div class="form-group">
+
+                    <label for="level-id">Geometry Dash Level ID</label>
+
+                    <input
+                        type="number"
+                        id="level-id"
+                        name="level-id"
+                        min="1"
+                        placeholder="Enter the level ID"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- ADDITIONAL INFORMATION -->
+                <div class="form-group">
+
+                    <label for="information">
+                        Additional Information (Optional)
+                    </label>
+
+                    <textarea
+                        id="information"
+                        name="information"
+                        rows="5"
+                        placeholder="Tell us more about your level..."
+                    ></textarea>
+
+                </div>
+
+
+                <!-- SUBMIT BUTTON -->
+                <button type="submit" class="submit-button">
+                    Submit Level
+                </button>
+
+            </form>
+
+
+            <!-- NOTICE -->
+            <p class="form-notice">
+                All level submissions are subject to CIL Team review.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            © 2026 Coelin Impossible Levels. All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

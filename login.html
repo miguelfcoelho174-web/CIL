@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Coelin Impossible Levels</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="logo">
+            <h1>CIL</h1>
+        </div>
+<nav class="navigation">
+    <a href="index.html">Home</a>
+    <a href="list.html">List</a>
+    <a href="submit-level.html">Submit Level</a>
+    <a href="submit-record.html">Submit Record</a>
+    <a href="rules.html">Rules</a>
+    <a href="profile.html">Profile</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="login.html">Login</a>
+</nav>
+    </header>
+
+    <main class="content">
+
+        <h2 class="section-title">Login to CIL</h2>
+
+        <form class="submission-form" id="login-form">
+
+            <div class="form-group">
+                <label for="username">Username or Email</label>
+                <input
+                    type="text"
+                    id="username"
+                    name="username"
+                    placeholder="Enter your username or email"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="submit-button">
+                Login
+            </button>
+
+        </form>
+
+        <p class="form-notice">
+            Don't have an account?
+            <a href="register.html">Create an account</a>
+        </p>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Coelin Impossible Levels. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById("login-form").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            alert("The login system is not connected yet. Please wait for the CIL account system.");
+        });
+    </script>
+
+</body>
+
+</html>

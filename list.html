@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>List | CIL</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            <h1>CIL</h1>
+            <span>COELIN IMPOSSIBLE LEVELS</span>
+        </div>
+
+<nav class="navigation">
+    <a href="index.html">Home</a>
+    <a href="list.html">List</a>
+    <a href="submit-level.html">Submit Level</a>
+    <a href="submit-record.html">Submit Record</a>
+    <a href="rules.html">Rules</a>
+    <a href="profile.html">Profile</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="login.html">Login</a>
+</nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <span class="subtitle">
+                GEOMETRY DASH · CIL RANKINGS
+            </span>
+
+            <h2>List</h2>
+
+            <p>
+                The hardest impossible levels in Geometry Dash.
+            </p>
+
+        </section>
+
+        <!-- LEVEL RANKING -->
+        <section class="rankings">
+
+            <h2>Rankings</h2>
+
+            <!-- SEARCH AND FILTERS -->
+            <div class="level-search-container">
+
+                <input
+                    type="text"
+                    id="level-search"
+                    placeholder="Search levels or creators..."
+                >
+
+                <select id="level-sort">
+
+                    <option value="ascending">
+                        Position: Ascending
+                    </option>
+
+                    <option value="descending">
+                        Position: Descending
+                    </option>
+
+                </select>
+
+                <span id="result-counter">2 results</span>
+
+            </div>
+
+            <!-- LEVELS -->
+            <div class="level-list">
+
+                <!-- #1 TEST LEVEL ALPHA -->
+                <div class="level-entry">
+
+                    <div class="level-header">
+
+                        <div class="level-position">#1</div>
+
+                        <div class="level-information">
+                            <h3>Test Level Alpha</h3>
+                            <p>Creator: Coelin</p>
+                            <p>Difficulty: Borderline Impossible</p>
+                            <p>Possibility Classification: Humanly Possible</p>
+                        </div>
+
+                        <div class="level-id">
+                            LEVEL ID
+                            <strong>153595686</strong>
+                        </div>
+
+                    </div>
+
+                    <!-- PLAYER RECORDS -->
+                    <div class="level-records">
+
+                        <h4>Player Records</h4>
+
+                        <p class="no-records">
+                            No approved records yet.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- #2 TEST LEVEL BETA -->
+                <div class="level-entry">
+
+                    <div class="level-header">
+
+                        <div class="level-position">#2</div>
+
+                        <div class="level-information">
+                            <h3>Test Level Beta</h3>
+                            <p>Creator: Coelin</p>
+                            <p>Difficulty: Extreme Demon</p>
+                            <p>Possibility Classification: Humanly Possible</p>
+                        </div>
+
+                        <div class="level-id">
+                            LEVEL ID
+                            <strong>153595666</strong>
+                        </div>
+
+                    </div>
+
+                    <!-- PLAYER RECORDS -->
+                    <div class="level-records">
+
+                        <h4>Player Records</h4>
+
+                        <p class="no-records">
+                            No approved records yet.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            COELIN IMPOSSIBLE LEVELS · EST. 2026
+        </p>
+
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button id="back-to-top" class="back-to-top" title="Back to Top">↑</button>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+    <script>
+        const backToTop = document.getElementById("back-to-top");
+
+        window.addEventListener("scroll", () => {
+            backToTop.style.display =
+                window.scrollY > 300 ? "block" : "none";
+        });
+
+        backToTop.addEventListener("click", () => {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+    </script>
+
+</body>
+
+</html>

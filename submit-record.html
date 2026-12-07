@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Submit Record | CIL</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            <h1>CIL</h1>
+            <span>Coelin Impossible Levels</span>
+        </div>
+
+       <!-- NAVIGATION -->
+<nav class="navigation">
+    <a href="index.html">Home</a>
+    <a href="list.html">List</a>
+    <a href="submit-level.html">Submit Level</a>
+    <a href="submit-record.html">Submit Record</a>
+    <a href="rules.html">Rules</a>
+    <a href="profile.html">Profile</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="login.html">Login</a>
+</nav>
+
+    </header>
+
+    <!-- SUBMIT RECORD -->
+    <main>
+
+        <section class="hero">
+
+            <span class="subtitle">PLAYER SUBMISSIONS</span>
+
+            <h2>Submit a Record</h2>
+
+            <p>
+                Submit your progress and video proof for a level
+                featured on the CIL List.
+            </p>
+
+        </section>
+
+        <!-- FORM CONTAINER -->
+        <section class="content">
+
+            <div class="section-title">
+                <h2>Record Submission Form</h2>
+
+                <p>
+                    Fill in all required information below.
+                </p>
+            </div>
+
+            <form id="record-form">
+
+                <div class="form-group">
+                    <label for="username">CIL Username</label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="Sign in to your CIL account"
+                        readonly
+                    >
+
+                    <small>
+                        Your username will be linked to your CIL account.
+                    </small>
+                </div>
+
+                <div class="form-group">
+                    <label for="level">Level</label>
+
+                    <select id="level" name="level" required>
+                        <option value="">Select a level</option>
+                        <option value="153595686">Test Level Alpha</option>
+                        <option value="153595666">Test Level Beta</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="progress">Progress (%)</label>
+
+                    <input
+                        type="number"
+                        id="progress"
+                        name="progress"
+                        min="1"
+                        max="100"
+                        placeholder="Enter your progress"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="platform">Proof Platform</label>
+
+                    <select id="platform" name="platform" required>
+                        <option value="">Select a platform</option>
+                        <option value="YouTube">YouTube</option>
+                        <option value="Twitch">Twitch</option>
+                        <option value="Medal.tv">Medal.tv</option>
+                        <option value="Google Drive">Google Drive</option>
+                        <option value="Streamable">Streamable</option>
+                        <option value="Other">Other (Direct Video Link)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="video-url">Video URL</label>
+
+                    <input
+                        type="url"
+                        id="video-url"
+                        name="video-url"
+                        placeholder="https://..."
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">
+                        Additional Notes (Optional)
+                    </label>
+
+                    <textarea
+                        id="notes"
+                        name="notes"
+                        rows="5"
+                        placeholder="Additional information about your record..."
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">
+                    Submit Record
+                </button>
+
+            </form>
+
+            <p class="form-notice">
+                All submissions are subject to CIL Team verification.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>
+            © 2026 Coelin Impossible Levels. All rights reserved.
+        </p>
+    </footer>
+
+</body>
+
+</html>
